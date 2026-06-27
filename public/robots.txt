@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bswdi.co.uk/sitemap.xml

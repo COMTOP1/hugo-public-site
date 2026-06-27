@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tags on Liam Burnand</title>
+		<link>https://bswdi.co.uk/tags/</link>
+		<description>Recent content in Tags on Liam Burnand</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 26 Jun 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://bswdi.co.uk/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Home-Lab</title>
+				<link>https://bswdi.co.uk/tags/home-lab/</link>
+				<pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
+				<guid>https://bswdi.co.uk/tags/home-lab/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Homelab</title>
+				<link>https://bswdi.co.uk/tags/homelab/</link>
+				<pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
+				<guid>https://bswdi.co.uk/tags/homelab/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Go</title>
+				<link>https://bswdi.co.uk/tags/go/</link>
+				<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+				<guid>https://bswdi.co.uk/tags/go/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Hugo</title>
+				<link>https://bswdi.co.uk/tags/hugo/</link>
+				<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+				<guid>https://bswdi.co.uk/tags/hugo/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Web</title>
+				<link>https://bswdi.co.uk/tags/web/</link>
+				<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+				<guid>https://bswdi.co.uk/tags/web/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>PostgreSQL</title>
+				<link>https://bswdi.co.uk/tags/postgresql/</link>
+				<pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+				<guid>https://bswdi.co.uk/tags/postgresql/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

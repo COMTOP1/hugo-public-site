@@ -1,0 +1,20 @@
+locale = "en"
+label = "English"
+direction = "ltr"
+weight = 1
+
+title = "Liam Burnand"
+
+[params]
+  dateFormat = "2 January 2006"
+
+  mainSections = ["projects"]
+  description = "Liam Burnand — software developer portfolio"
+
+[params.author]
+  name = "Liam Burnand"
+  headline = "Software Developer"
+  bio = "I build things with code. Interested in Go, web development, and open source."
+  links = [
+    { github = "https://github.com/COMTOP1" },
+  ]
