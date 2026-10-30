@@ -21,6 +21,7 @@ RUN hugo --minify
 
 FROM nginx:alpine
 
+COPY nginx/default.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /site/public /usr/share/nginx/html
 
 EXPOSE 80
