@@ -16,7 +16,7 @@ Static sites are fast, cheap to host, and simple to maintain. Hugo's build times
 - **Generator:** Hugo
 - **Theme:** Congo
 - **Hosting:** Deployed as static files
-- **Source:** [`COMTOP1/hugo-public-site`](https://github.com/COMTOP1)
+- **Source:** [`COMTOP1/hugo-public-site`](https://github.com/COMTOP1/hugo-public-site)
 
 ## What's here
 
