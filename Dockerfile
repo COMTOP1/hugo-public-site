@@ -17,7 +17,7 @@ RUN apt-get update -q && apt-get install -qy --no-install-recommends git curl \
 WORKDIR /site
 
 COPY . .
-RUN hugo --minify
+RUN hugo --minify --cleanDestinationDir
 
 FROM nginx:alpine
 
